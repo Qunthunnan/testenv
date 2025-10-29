@@ -1,0 +1,17 @@
+{
+  "library": {
+    "name": "react-devlink",
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "description": "",
+    "id": "react-devlink"
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1761218659471,
+      "version": "1.8.46"
+    }
+  }
+}

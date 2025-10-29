@@ -1,0 +1,16 @@
+.form_submit-btn {
+  border-style: solid;
+  border-width: 1px;
+  border-color: hsla(0, 0.00%, 0.00%, 0.00);
+  border-radius: 1px;
+
+  background-color: hsla(0, 0.00%, 10.20%, 1.00);
+
+  transition: border-color 200ms ease;
+
+  cursor: pointer;
+}
+
+.form_submit-btn:hover {
+  border-color: hsla(236.90322580645162, 100.00%, 69.61%, 1.00);
+}

@@ -1,0 +1,14 @@
+**/node_modules/
+**/*env
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+**/out/
+
+.vscode/
+.idea/
+*.swp
+
+**/.cache/
+**/.parcel-cache/
